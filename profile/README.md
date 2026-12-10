@@ -7,11 +7,11 @@
 
 <p align="center"><strong>Own your AI.</strong></p>
 
-Lemnia sviluppa un sistema operativo di AI privata per le aziende. Lemnia adatta modelli aperti e li esegue nell’infrastruttura prevista per ciascuna edizione.
+Lemnia sviluppa un sistema operativo di AI privata per le aziende. Lemnia esegue i propri modelli, adattati da modelli aperti, nell’infrastruttura di ciascuna edizione. Il sistema opera senza chiamate a servizi di AI esterni.
 
 ## Lemnia Enterprise
 
-Per le organizzazioni dei settori regolamentati.
+Per le organizzazioni regolamentate.
 
 Lemnia Enterprise è progettata per i vostri processi critici, nella vostra infrastruttura, in sede. Il modulo separato di cybersicurezza è pensato per la continuità operativa e il ripristino, con accesso in sola lettura alle evidenze della piattaforma.
 
