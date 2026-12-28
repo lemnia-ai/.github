@@ -7,8 +7,20 @@
 
 <p align="center"><strong>Own your AI.</strong></p>
 
-L’AI aziendale per i settori regolamentati. Lavora sui vostri processi critici, dentro la vostra infrastruttura.
+Sviluppiamo Lemnia, il sistema operativo di intelligenza artificiale per le aziende.
 
-Gira nella vostra infrastruttura, in sede. Lemnia è disponibile anche in hosting privato.
+## Lemnia Enterprise
 
-[lemnia.ai](https://lemnia.ai)
+Per le organizzazioni regolamentate.
+
+Installate e gestite Lemnia nella vostra infrastruttura. Quando controllate una fattura, potete risalire da ogni importo alla pagina da cui Lemnia lo ha letto. I permessi aziendali stabiliscono chi può consultare quei dati.
+
+## Lemnia Business
+
+Per le piccole imprese.
+
+Lo storico degli appuntamenti vi aiuta a decidere quali clienti ricontattare e quando.
+
+Gestiamo noi l’infrastruttura. Ogni impresa ha un ambiente separato per i propri dati, le chiavi e le copie di sicurezza. Il servizio che esegue i modelli è condiviso.
+
+[lemnia.ai](https://lemnia.ai/)
